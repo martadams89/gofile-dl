@@ -23,7 +23,7 @@ psutil>=5.9.8
 certifi==2026.11.20
 charset-normalizer==3.5.3
 idna==3.11
-urllib3==2.8.0
+urllib3==2.8.1
 
 # For testing (uncomment when needed)
 # pytest>=7.4.0
