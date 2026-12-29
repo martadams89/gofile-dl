@@ -31,7 +31,7 @@ jobs:
       # the reusable build-and-push workflow.
       - name: Scan Dockerfile vulnerabilities using Checkov
         id: checkov
-        uses: bridgecrewio/checkov-action@094c149ca280ac4d3a19155f44f6bcd46ee14724 # v12.3154.0
+        uses: bridgecrewio/checkov-action@fdf85bc60e61da6ec67adebb33609976e3ad7c31 # v12.3156.0
         with:
           directory: .
           framework: dockerfile
